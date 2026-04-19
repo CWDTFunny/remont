@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    margin: 0;
+    font-family: "Jost", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    background-color: #FFFFFF;
+    color:black;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+img{
+    max-width: 100%;
+}
+
+.header {
+    background-color: white;
+    display: block;
+    position: fixed;
+    top: 0;
+    padding-top: 10px;
+    height: 35px;
+    width: 100vw;
+    padding: 15px;
+}
+
+.header .container{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.header_logo {
+color: #21304E;
+font-size: 24px;
+}
+
+.header__nav {
+}
+
+.header__nav a {
+font-size: 24px;
+}
+    
+
+.header__list {
+display: flex;
+gap: 80px;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+}
+
+
+.number {
+font-size: 24px;
+}
+
+
+.main {
+    
+}
+.welcome {
+color: #FFFFFF;
+padding: 500px 0;
+padding-bottom: 40px;
+background-image: url(img/intro.png);
+background-size: cover;
+background-position: center;
+}
+
+.welcome__sumbit {
+    font-size: 38px;
+
+}
+.welcome__title {
+font-size: 20px;
+margin-bottom: 10px;
+}
+
+.btn {
+display: flex;
+align-items: center;
+text-transform: uppercase;
+justify-content: center;
+font-weight: 500;
+width: 270px;
+height: 50px;
+color: black;
+background-color: white;
+transition:opacity 1s;
+}
+
+.btn:hover{
+    opacity: 0.8;
+}
+
+.yslugi {
+    height: 780px;
+    background-color: #E8E8E8;
+}
+.card {
+    padding: 20px 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 20px;
+    height: 630px;
+    width: 300px;
+}
+.img__card {
+}
+.card__title {
+
+}
+.card__desc {
+    gap: 10px;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.boton {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    justify-content: center;
+    font-weight: 500;
+    width: 300px;
+    height: 50px;
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+
+}
+
+.yslugi .container{
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px 10px;
+
+}
+
+.nashi_yslugi{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.boton__np{
+    margin-top: 130px;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    justify-content: center;
+    font-weight: 500;
+    width: 300px;
+    height: 50px;
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.skidka{
+    padding-top: 20px;
+    font-size: 50px;
+}
+
+.skidka_desk{
+    gap: 20px;
+    font-size: 200px;
+    
+}
+
+.btn_skidka{
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.order{
+    height: 330px;
+    padding: auto;
+    color: white;
+    background-image: url(img/fon.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.rab__desc{
+    padding-bottom: 20px;
+    padding-top: 25px;
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.rab__title{
+    padding-top: 20px;
+}
+
+.rab{
+    background-color: #E8E8E8;
+}
+
+.rab .container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px 10px;
+}
+
+.circle {
+    color: white;
+    background-color: black;
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 50%;
+    border: 2px solid black;
+  }
+
+.card__rab{
+    gap: 20px 20px;
+    padding: 20px 20px;
+    text-align: center;
+    background-color: white;
+    width: 270px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.nas{
+    background-color: #E8E8E8;
+}
+
+.nas__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nas__inner {
+    display: flex;
+    flex-direction: column; /* По умолчанию, элементы идут в строку: изображение слева, текст справа */
+    justify-content: space-between;
+    width: 100%;
+}
+
+.text__nas__h {
+    max-width: 100%; /* Можно настроить ширину текста */
+}
+
+.nas__imagn{
+}
+
+.nas__image img {
+    margin-top: 50px;
+    width: 1000px;
+    height: 700px; /* Изображение будет адаптироваться по ширине контейнера */
+}
+
+.text__img {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.text__img img {
+    margin-right: 15px; /* Отступ между галочкой и текстом */
+}
+
+
+.nas__title{
+    font-size: 50px;
+
+}
+
+
+
+
